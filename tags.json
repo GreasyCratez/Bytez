@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "bytez",
+  "kind": "instrument",
+  "style": "experimental",
+  "family": "Synth",
+  "tags": [
+    "algorithmic",
+    "generative",
+    "chiptune",
+    "glitch",
+    "lo-fi",
+    "circuit-bent"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "glitch",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
