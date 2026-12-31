@@ -92,3 +92,6 @@ Anything else: [support@greasy.wtf](mailto:support@greasy.wtf) · [Discord](http
 MIT (see [LICENSE](LICENSE)). Copyright (c) 2026 GreasyCratez.
 Fonts: Barlow Semi Condensed and Titillium Web (SIL Open Font License, `tools/fonts/`).
 All DSP, skins, and presets are original code, written for the public Bytebeat technique (short integer expressions of a time counter); no code was copied from any other instrument.
+
+More plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).
+The plugins are free. [Leave a tip](https://ko-fi.com/greazy).
